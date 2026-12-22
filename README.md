@@ -1,43 +1,86 @@
-# eBuy · E-commerce App UI (Flutter)
+<div align="right">
 
-A multi-screen Flutter e-commerce UI: onboarding, sign up, home feed, search with filters, saved items and account.
+**English** · [Bahasa Indonesia](README.id.md)
 
-📸 [See it on Instagram](https://www.instagram.com/p/CzHLjbVSBhA/)
+</div>
 
-## Screens
+# eBuy: fashion e-commerce app
 
-| Screen | File |
-|---|---|
-| Onboarding | `lib/view/on_boarding/on_boarding_view.dart` |
-| Sign up | `lib/view/login/sign_up_view.dart` |
-| Home (sections, styles, recently viewed) | `lib/view/home/home_view.dart` |
-| Product list, filter, price range | `lib/view/home/` |
-| Search | `lib/view/search/search_view.dart` |
-| Saved items | `lib/view/fav/saved_item_view.dart` |
-| Account | `lib/view/account/account_view.dart` |
-| Bottom tab bar | `lib/view/main_tab/main_tabview.dart` |
+[![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)](#tech-stack)
+[![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)](#tech-stack)
 
-## Highlights
+eBuy is a fashion shop interface with onboarding, sign up, a home feed of new trends, product lists, search with filters and price sorting, saved items and an account area.
 
-- 18 reusable widgets in `lib/common_widget/` (product cell, sort and filter rows, round buttons and text fields)
-- Central color palette in `lib/common/color_extension.dart`
-- San Francisco Display font bundled in `assets/font/`
+**Product form:** a mobile app for Android and iOS. It is a UI study with sample products, not a store.
 
-## Tech
+## Table of contents
 
-Flutter 3 · Dart · `cupertino_icons` · `flutter_lints`
+- [Background](#background)
+- [Features](#features)
+- [Architecture](#architecture)
+- [Tech stack](#tech-stack)
+- [Testing](#testing)
+- [Status](#status)
+- [Getting started](#getting-started)
+- [Author](#author)
 
-## Run locally
+## Background
+
+Filtering is where shop apps get crowded: brand, colour, fit, gender, product type and price all compete for space. This project practises a filter screen and a tabbed shop shell in plain Flutter, without extra packages.
+
+## Features
+
+**Shopping**
+- Onboarding and sign up.
+- Home feed with new trends.
+- Product list, search and saved items.
+
+**Filters**
+- Filter by brand, colour, body fit, gender, product type and material.
+- Price range and sorting from low to high or high to low.
+
+**Account**
+- My details, address book, orders, payment methods, gift cards and help.
+
+## Architecture
+
+```mermaid
+flowchart LR
+    U["User"] --> S["Flutter screens"]
+    S --> W["Shared widgets and theme"]
+    S --> D["Sample data in Dart<br/>no back end"]
+```
+
+## Tech stack
+
+| Layer | Technology |
+| --- | --- |
+| Language and framework | Flutter, Dart (SDK `>=3.0.2 <4.0.0`) |
+
+## Testing
+
+No project tests yet.
+
+## Status
+
+A UI slicing project for practice and portfolio. Screens run on static sample data: there is no back end, real sign-in or payment, and the code is not production ready.
+
+## Getting started
+
+### Requirements
+
+- Flutter 3.10 or a later 3.x release (Dart SDK `>=3.0.2 <4.0.0`)
+
+### Run
 
 ```bash
-git clone https://github.com/Rizky28eka/Ebuy_Ecommerce_App.git
-cd Ebuy_Ecommerce_App
+git clone https://github.com/Rizky28eka/ebuy.git
+cd ebuy
 flutter pub get
 flutter run
 ```
 
 ## Author
 
-Made by **Rizky Eka Haryadi** · [heyeka.io](https://heyeka.io) · [GitHub](https://github.com/Rizky28eka)
-
-If this helped you, a ⭐ on the repo is appreciated.
+**Rizky Eka Haryadi**  
+[GitHub](https://github.com/Rizky28eka) · [LinkedIn](https://www.linkedin.com/in/rizky28eka/) · [Portfolio](https://heyeka.io)
